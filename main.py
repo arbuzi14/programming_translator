@@ -1,5 +1,4 @@
-from googletrans import Translator
-from googletrans import LANGUAGES
+from googletrans import Translator, LANGUAGES
 
 
 title ="Music’s Impact and Influence on Everyday Life"
@@ -37,5 +36,5 @@ available_languages = f"список доступных языков {LANGUAGES}
 print(available_languages)
 language =input("введите один из доступных языков: ")
 translator = Translator()
-result = translator.translate(article, dest=language)
+result = translator.translate(article, dest=language).text
 print(result)
